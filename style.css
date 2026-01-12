@@ -1,0 +1,21 @@
+img {
+    float: left;
+    margin-right: 40px;
+}
+
+form {
+    float: left;
+    margin-top: 50px;
+}
+.img{
+  list-style: none;
+}
+.list{
+    display: flex;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}

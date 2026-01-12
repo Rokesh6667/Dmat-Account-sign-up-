@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Demat Account Signup</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Image on left */
+        .image-section {
+            float: left;
+            width: 45%;
+            margin-top: 60px;
+            margin-left: 20px;
+        }
+
+        .image-section img {
+            width: 600px;
+            height: 1050;
+        }
+
+        /* Form on right */
+        .form-section {
+            float: left;
+            width: 40%;
+            margin-top: 60px;
+            margin-left: 80px;
+        }
+
+        h2 {
+            margin-bottom: 30px;
+        }
+
+        input {
+            width: 350px;
+            padding: 12px;
+            margin-bottom: 25px;
+            font-size: 15px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        button {
+            padding: 10px 30px;
+            font-size: 16px;
+            margin-right: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <!-- LEFT IMAGE -->
+    <div class="image-section">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCTaiz7CeXDK6sjf7q427EVlNE9s-Ycd1AHQ&s"
+             alt="Open Demat Account">
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="form-section">
+        <form action="signup.html" method="GET" target="_blank">
+
+            <h2>Demat Account Signup</h2>
+
+            <input type="text" name="username" placeholder="Username" required>
+
+            <br>
+
+            <label>DOB:</label><br>
+            <input type="date" name="dateofbirth">
+
+            <br>
+
+            <input type="password" name="password" placeholder="Password" required>
+
+            <br>
+            <div>
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="Male" required value="Male">
+            </div>
+            <div>
+                <label for="female">Female</label>
+                <input type="radio" name="gender" id="Female" required value="Female">
+            </div>
+
+            <button type="submit">Signup</button>
+            <br>
+            <br>
+            <div >
+            <button type="reset">Reset</button>
+            </div>
+            
+
+        </form>
+    </div>
+
+</body>
+</html>
